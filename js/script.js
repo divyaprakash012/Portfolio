@@ -58,3 +58,4 @@
   }, { rootMargin: '-40% 0px -55% 0px' });
   document.querySelectorAll('section[id]').forEach(function (s) { spy.observe(s); });
 })();
+
